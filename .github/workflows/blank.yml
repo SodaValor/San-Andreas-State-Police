@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>San Andreas State Police | FiveM</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>San Andreas State Police</h1>
+    <p>Protecting & Serving the State of San Andreas</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#command">Command</a>
+    <a href="#divisions">Divisions</a>
+    <a href="#apply">Apply</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2>About SASP</h2>
+    <p>
+        The San Andreas State Police is a professional FiveM roleplay department
+        dedicated to realistic patrol, investigations, and highway enforcement.
+        We uphold high RP standards and immersive scenarios.
+    </p>
+</section>
+
+<section id="command">
+    <h2>Command Staff</h2>
+    <ul>
+        <li>Colonel – John Doe</li>
+        <li>Lieutenant Colonel – Jane Doe</li>
+        <li>Major – Vacant</li>
+    </ul>
+</section>
+
+<section id="divisions">
+    <h2>Divisions</h2>
+    <div class="cards">
+        <div class="card">Highway Patrol</div>
+        <div class="card">Criminal Investigations Division</div>
+        <div class="card">SWAT</div>
+        <div class="card">Training Division</div>
+    </div>
+</section>
+
+
+<section id="apply">
+    <h2>Join SASP</h2>
+    <p>
+        Interested in joining the San Andreas State Police?
+        Click the button below to apply.
+    </p>
+    <button onclick="applyNow()">Apply Now</button>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>Discord: discord.gg/YOURSERVER</p>
+    <p>Email: sasp@yourserver.com</p>
+</section>
+
+<footer>
+    <p>© 2026 San Andreas State Police | FiveM Roleplay</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
